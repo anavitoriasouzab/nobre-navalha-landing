@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://DOMINIO-DA-NOBRE-NAVALHA.com.br/</loc>
+    <lastmod>2026-10-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://DOMINIO-DA-NOBRE-NAVALHA.com.br/assets/img/cadeira-couro.webp</image:loc>
+      <image:title>Cadeira de barbeiro de couro na Nobre Navalha, em Curitiba</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://DOMINIO-DA-NOBRE-NAVALHA.com.br/assets/img/corte-degrade.webp</image:loc>
+      <image:title>Corte masculino com degradê na Nobre Navalha, Curitiba</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://DOMINIO-DA-NOBRE-NAVALHA.com.br/assets/img/barba-navalha.webp</image:loc>
+      <image:title>Barbeiro aparando a barba de um cliente na Nobre Navalha</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://DOMINIO-DA-NOBRE-NAVALHA.com.br/assets/img/acessorios-barba.webp</image:loc>
+      <image:title>Pincel, óleo e navalha de barbear na Nobre Navalha Barbearia</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://DOMINIO-DA-NOBRE-NAVALHA.com.br/politica-de-privacidade.html</loc>
+    <lastmod>2026-10-18</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>

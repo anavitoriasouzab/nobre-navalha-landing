@@ -1,0 +1,7 @@
+# Nobre Navalha Barbearia (projeto fictício de portfólio)
+# Sem indexação. Para indexar, troque Disallow por Allow e DOMINIO-DA-NOBRE-NAVALHA.com.br pelo domínio real.
+
+User-agent: *
+Disallow: /
+
+Sitemap: https://DOMINIO-DA-NOBRE-NAVALHA.com.br/sitemap.xml
